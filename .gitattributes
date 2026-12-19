@@ -1,0 +1,5 @@
+# Keep LF everywhere: shell scripts run on Linux, PHP/JS don't care.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.svg text eol=lf

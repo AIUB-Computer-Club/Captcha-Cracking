@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "seq": {
+    "users": 3,
+    "teams": 1,
+    "captchas": 0
+  },
+  "users": [
+    {
+      "id": 1,
+      "student_id": "admin",
+      "name": "Administrator",
+      "email": null,
+      "phone": null,
+      "password_hash": "a1a8447eec9ac8910438738d87f3b3a4:cc2fa660f888b65630edf4dd119fc5fef0b78d2ad54c02384f83a14e1c301be0",
+      "role": "admin",
+      "created_at": 1796579198765
+    },
+    {
+      "id": 2,
+      "student_id": "24-00001-1",
+      "name": "Demo Participant One",
+      "email": "demo1@example.com",
+      "phone": "01700000001",
+      "password_hash": "f18483c2dbf83fbaf76ce72785766a28:2df41734ebdc56dc19b0e99783c99b07f727d3cea296528781b8416ee5a9c494",
+      "role": "participant",
+      "created_at": 1796579304314
+    },
+    {
+      "id": 3,
+      "student_id": "24-00002-1",
+      "name": "Demo Participant Two",
+      "email": null,
+      "phone": null,
+      "password_hash": "d4a271f13b9e333ffb60476d31e78303:c2975c76c93063ea3e2282c5edadb63271c0294864dfd135c0c81635cab61473",
+      "role": "participant",
+      "created_at": 1796579406789
+    }
+  ],
+  "sessions": [],
+  "teams": [
+    {
+      "id": 1,
+      "name": "Team 01",
+      "created_at": 1796579357493
+    }
+  ],
+  "team_members": [
+    {
+      "team_id": 1,
+      "user_id": 2
+    },
+    {
+      "team_id": 1,
+      "user_id": 3
+    }
+  ],
+  "rounds": [
+    {
+      "no": 1,
+      "name": "Preliminary Team Qualifier",
+      "difficulty": "easy",
+      "duration_min": 20,
+      "target": 10,
+      "skip_penalty_s": 20,
+      "max_wrong": 4,
+      "lockout_s": 30,
+      "qualify_top": 20,
+      "status": "pending",
+      "started_at": null,
+      "ends_at": null,
+      "ended_at": null
+    },
+    {
+      "no": 2,
+      "name": "Team Semifinal",
+      "difficulty": "medium",
+      "duration_min": 30,
+      "target": 15,
+      "skip_penalty_s": 25,
+      "max_wrong": 4,
+      "lockout_s": 30,
+      "qualify_top": 10,
+      "status": "pending",
+      "started_at": null,
+      "ends_at": null,
+      "ended_at": null
+    },
+    {
+      "no": 3,
+      "name": "Team Finale",
+      "difficulty": "hard",
+      "duration_min": 40,
+      "target": 20,
+      "skip_penalty_s": 30,
+      "max_wrong": 3,
+      "lockout_s": 30,
+      "qualify_top": 2,
+      "status": "pending",
+      "started_at": null,
+      "ends_at": null,
+      "ended_at": null
+    }
+  ],
+  "round_teams": [],
+  "round_players": [],
+  "captchas": [],
+  "settings": {
+    "signup_open": true
+  }
+}

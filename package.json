@@ -1,0 +1,17 @@
+{
+  "name": "aiubcc-captcha-cracking",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run dev --prefix frontend",
+    "lint": "npm run lint --prefix frontend",
+    "test:unit": "node --test tests/unit/forminatorCsv.test.mjs tests/unit/captchaLogic.test.mjs tests/unit/roundRules.test.mjs",
+    "test:api": "bash tests/run-api-tests.sh",
+    "test": "npm run test:unit",
+    "build": "node scripts/package.mjs",
+    "deploy": "node scripts/deploy.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
